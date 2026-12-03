@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b13"><title>NEXUS — Gaming Communities</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="sidebar">
+ <a class="brand" href="#" data-view="home"><span class="logo">N</span><span>NEXUS</span></a>
+ <div class="nav-caption">WORKSPACE</div>
+ <button class="nav active" data-view="home"><span>⌂</span> Home</button>
+ <button class="nav" data-view="discover"><span>⌕</span> Discover</button>
+ <button class="nav" data-view="servers"><span>▦</span> My Servers</button>
+ <button class="nav" data-view="friends"><span>♧</span> Friends</button>
+ <div class="nav-caption community-caption">YOUR SERVERS <button id="newServerShortcut">＋</button></div>
+ <div id="serverShortcuts" class="server-shortcuts">
+  <button data-server="Minecraft Hub"><i class="dot green"></i>Minecraft Hub</button>
+  <button data-server="Fortnite Central"><i class="dot purple"></i>Fortnite Central</button>
+  <button data-server="Valorant Lounge"><i class="dot red"></i>Valorant Lounge</button>
+ </div>
+ <div class="profile"><div class="avatar">P</div><div><b>PlayerOne</b><small><i class="online-dot"></i> Online</small></div><button data-view="settings" title="Settings">⚙</button></div>
+</aside>
+<main>
+ <header><div><span class="muted">NEXUS</span><span class="slash">/</span><b id="breadcrumb">Home</b></div><div class="header-actions"><button title="Notifications">♢</button><button class="avatar mini" data-view="settings">P</button></div></header>
+ <section class="view active" id="home">
+  <div class="hero"><div class="hero-copy"><label>✦ YOUR GAMING UNIVERSE</label><h1>Find your people.<br><em>Play together.</em></h1><p>One network for every game, every country, and every kind of player.</p><button class="primary" data-view="discover">Explore communities ↗</button><button class="secondary" data-view="servers">Create a server ＋</button></div><div class="hero-orb">N<span>✦</span></div></div>
+  <div class="section-head"><div><label>YOUR SPACE</label><h2>Jump back in</h2></div><button class="text-button" data-view="servers">View all →</button></div>
+  <div class="community-cards">
+   <article class="community-card"><div class="cover minecraft">MINECRAFT <small>2.4k online</small></div><div class="card-info"><div class="game-icon green-bg">M</div><div><b>Minecraft Hub</b><small>Survival · SMP · Building</small></div><button class="arrow" data-server="Minecraft Hub">↗</button><p>🌍 International</p></div></article>
+   <article class="community-card"><div class="cover fortnite">FORTNITE <small>1.8k online</small></div><div class="card-info"><div class="game-icon purple-bg">F</div><div><b>Fortnite Central</b><small>Squads · Builds · Events</small></div><button class="arrow" data-server="Fortnite Central">↗</button><p>🇺🇸 United States</p></div></article>
+   <article class="community-card"><div class="cover valorant">VALORANT <small>956 online</small></div><div class="card-info"><div class="game-icon red-bg">V</div><div><b>Valorant Lounge</b><small>Ranked · Coaching · LFG</small></div><button class="arrow" data-server="Valorant Lounge">↗</button><p>🇭🇺 Hungary</p></div></article>
+  </div>
+  <div class="two-panels"><div class="panel"><label>LIVE ON NEXUS</label><h2>Community activity</h2><p><b>AlexTheBuilder</b> shared a new build in <strong>Minecraft Hub</strong><small>2m ago</small></p><p><b>NovaPlays</b> is looking for a squad in <strong>Fortnite Central</strong><small>8m ago</small></p><p><b>pixel.exe</b> started a discussion in <strong>Valorant Lounge</strong><small>14m ago</small></p></div><div class="panel"><label>YOUR PEOPLE</label><h2>Friends online · 4</h2><p>🟢 lunar.exe <small>Playing Minecraft</small></p><p>🟢 Kairo <small>Online</small></p><p>🟢 mira <small>Playing Valorant</small></p><p>🟢 JettBuilds <small>Online</small></p></div></div>
+ </section>
+ <section class="view" id="discover"><label>FIND YOUR NEXT COMMUNITY</label><h1>Discover <em>communities.</em></h1><p class="muted">Explore gaming spaces from around the world.</p><input id="discoverSearch" class="search" placeholder="Search communities or games…"><div class="filters"><button class="chip active" data-filter="all">All</button><button class="chip" data-filter="minecraft">Minecraft</button><button class="chip" data-filter="fortnite">Fortnite</button><button class="chip" data-filter="valorant">Valorant</button><button class="chip" data-filter="roblox">Roblox</button><button class="chip" data-filter="cs2">CS2</button></div><div id="discoverGrid" class="discover-grid">
+  <article data-tags="minecraft international"><div class="cover minecraft">MINECRAFT</div><h3>Minecraft Hub</h3><p>Survival, SMP and creative builds.</p><small>18.2k members · International</small><button class="join" data-join="Minecraft Hub">Join community</button></article>
+  <article data-tags="fortnite united states"><div class="cover fortnite">FORTNITE</div><h3>Fortnite Central</h3><p>Find teammates and share plays.</p><small>12.6k members · United States</small><button class="join" data-join="Fortnite Central">Join community</button></article>
+  <article data-tags="valorant hungary"><div class="cover valorant">VALORANT</div><h3>Valorant Lounge</h3><p>Ranked groups, tips and tournaments.</p><small>8.9k members · Hungary</small><button class="join" data-join="Valorant Lounge">Join community</button></article>
+  <article data-tags="roblox international"><div class="cover roblox">ROBLOX</div><h3>Roblox Universe</h3><p>Discover games and meet players.</p><small>7.3k members · International</small><button class="join" data-join="Roblox Universe">Join community</button></article>
+  <article data-tags="cs2 europe"><div class="cover cs2">COUNTER-STRIKE</div><h3>CS2 Competitive</h3><p>Find stacks and talk strategy.</p><small>6.1k members · Europe</small><button class="join" data-join="CS2 Competitive">Join community</button></article>
+ </div></section>
+ <section class="view" id="servers"><label>BUILD YOUR SPACE</label><div class="page-title"><div><h1>My <em>servers.</em></h1><p class="muted">Manage your communities and build your own gaming space.</p></div><button class="primary" id="createServerBtn">＋ Create a server</button></div><div class="stats"><div><small>YOUR SERVERS</small><b id="serverCount">3 <i>/ 10</i></b></div><div><small>MEMBERS ACROSS SERVERS</small><b>5,284</b></div><div><small>YOUR PLAN</small><b>Free <i>· upgrade anytime</i></b></div></div><div id="serverList" class="server-list">
+  <button class="server-row" data-server="Minecraft Hub"><span class="game-icon green-bg">M</span><span class="server-main"><b>Minecraft Hub</b><small>International · Minecraft · Public</small></span><span class="member-count">♧ 2,410 members</span><i>Owner</i></button>
+  <button class="server-row" data-server="Fortnite Central"><span class="game-icon purple-bg">F</span><span class="server-main"><b>Fortnite Central</b><small>United States · Fortnite · Public</small></span><span class="member-count">♧ 1,802 members</span><i>Admin</i></button>
+  <button class="server-row" data-server="Valorant Lounge"><span class="game-icon red-bg">V</span><span class="server-main"><b>Valorant Lounge</b><small>Hungary · Valorant · Private</small></span><span class="member-count">♧ 1,072 members</span><i>Owner</i></button>
+ </div></section>
+ <section class="view" id="serverRoom">
+  <div class="server-layout"><aside class="channel-sidebar"><div class="server-heading"><div><b id="roomName">Minecraft Hub</b><small>Community server</small></div><button id="serverMenu">•••</button></div><div class="channel-label">TEXT CHANNELS <button id="addChannel">＋</button></div><div id="channelList" class="channel-list"><button class="channel active" data-channel="general"># general</button><button class="channel" data-channel="introductions"># introductions</button><button class="channel" data-channel="looking-for-group"># looking-for-group</button><button class="channel" data-channel="screenshots"># screenshots</button></div><div class="channel-label">VOICE CHANNELS</div><div class="channel-list"><button class="channel" data-voice="Gaming room">◖ Gaming room</button><button class="channel" data-voice="Chill lounge">◖ Chill lounge</button></div><div class="room-user"><div class="avatar">P</div><div><b>PlayerOne</b><small>Owner · Online</small></div></div></aside>
+   <div class="chat-area"><div class="chat-top"><div><b id="channelTitle"># general</b><small>Welcome to the community chat</small></div><button id="membersToggle">♧ Members</button></div><div id="chatMessages" class="chat-messages"><div class="day-divider">TODAY</div><div class="message"><div class="avatar avatar-green">A</div><div><b>AlexTheBuilder <small>09:12</small></b><p>Welcome everyone! Share what you're working on today 👋</p></div></div><div class="message"><div class="avatar avatar-purple">L</div><div><b>lunar.exe <small>09:16</small></b><p>Anyone up for a survival session later?</p></div></div><div class="message"><div class="avatar avatar-red">K</div><div><b>Kairo <small>09:19</small></b><p>I'm in! I'll bring some supplies.</p></div></div></div><form id="messageForm" class="message-form"><span>#</span><input id="messageInput" placeholder="Message #general" maxlength="1000" autocomplete="off"><button type="submit">➤</button></form></div>
+   <aside id="memberPanel" class="member-panel"><b>MEMBERS — 4</b><small>ONLINE — 3</small><p>🟢 PlayerOne <i>Owner</i></p><p>🟢 AlexTheBuilder</p><p>🟢 lunar.exe</p><small>OFFLINE — 1</small><p>⚫ Kairo</p></aside>
+  </div>
+ </section>
+ <section class="view" id="friends"><label>YOUR GAMING CIRCLE</label><h1>Friends <em>online.</em></h1><div class="panel friend-panel"><h2>Online — 4</h2><p>🟢 lunar.exe <small>Playing Minecraft</small></p><p>🟢 Kairo <small>Online</small></p><p>🟢 mira <small>Playing Valorant</small></p><p>🟢 JettBuilds <small>Online</small></p></div></section>
+ <section class="view" id="settings"><label>MAKE IT YOURS</label><h1>Account <em>settings.</em></h1><div class="panel friend-panel"><h2>PlayerOne</h2><p class="muted">@playerone · Free plan</p><hr><p>Appearance <small>Dark theme</small></p><p>Language <small>English</small></p><p>Privacy <small>Manage →</small></p></div></section>
+ <footer>© 2026 NEXUS NETWORK <span>MADE FOR PLAYERS, EVERYWHERE ✦</span></footer>
+</main>
+<div class="overlay" id="createModal"><div class="modal"><button class="close" data-close>×</button><label>START A COMMUNITY</label><h2>Create your <em>server.</em></h2><p class="muted">Choose the basics. You can customize more later.</p><form id="createForm">
+ <label>Server name<input id="serverName" required maxlength="32" placeholder="e.g. The Gaming Lounge"></label>
+ <label>Games <small>Choose any number</small><div class="check-grid"><label><input type="checkbox" value="Minecraft"> Minecraft</label><label><input type="checkbox" value="Fortnite"> Fortnite</label><label><input type="checkbox" value="Roblox"> Roblox</label><label><input type="checkbox" value="Valorant"> Valorant</label><label><input type="checkbox" value="CS2"> CS2</label><label><input type="checkbox" value="GTA V"> GTA V</label></div></label>
+ <label>Countries <small>Choose any number · Ctrl/Cmd-click for multiple</small><select id="countries" multiple><option>Hungary</option><option>United States</option><option>United Kingdom</option><option>Germany</option><option>France</option><option>International</option></select></label>
+ <div class="form-two"><label>Language<select><option>English</option><option>Hungarian</option><option>German</option></select></label><label>Privacy<select id="privacy"><option>Public</option><option>Private</option></select></label></div>
+ <button class="primary full" type="submit">Create server ↗</button></form></div></div>
+<div class="overlay" id="channelModal"><div class="modal compact"><button class="close" data-close>×</button><label>SERVER SETUP</label><h2>Add a <em>channel.</em></h2><form id="channelForm"><label>Channel name<input id="channelName" required maxlength="30" placeholder="e.g. clips-and-highlights"></label><button class="primary full" type="submit">Add channel</button></form></div></div>
+<div class="toast" id="toast"></div><script src="app.js"></script>
+</body></html>
